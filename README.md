@@ -1,7 +1,5 @@
 # PDMIU Flutter Project
 
-Name: Mohamed Amine Abidi  
-Matricola: 342681  
 
 ## Project Title
 To-Do Countdown Application
